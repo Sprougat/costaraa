@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costara — Dashboard Pengeluaran Masyarakat Indonesia</title>
+  <meta name="description" content="Jelajahi rata-rata pengeluaran masyarakat Indonesia, bandingkan pengeluaran antarprovinsi, serta pahami tren dan pola konsumsi berdasarkan data resmi BPS.">
+  <meta name="theme-color" content="#2563EB">
+  <meta property="og:title" content="Costara — Dashboard Pengeluaran Masyarakat Indonesia">
+  <meta property="og:description" content="Jelajahi pengeluaran per kapita, tren, dan pola konsumsi antarprovinsi berdasarkan data resmi BPS.">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:type" content="website">
+  <!-- canonical -->
+  <link rel="icon" href="/assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script defer src="/vendor/chart.umd.min.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body id="ringkasan">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m7 17 10-10M7 7h10v10"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><path d="M3 6a9 3 0 1 0 18 0 9 3 0 1 0-18 0m0 0v12a9 3 0 0 0 18 0V6M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6H2Zm1 12h18M6 12v6m6-6v6m6-6v6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm2-3v6m10-6v6M3 11h18M8 16h2"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v10q0 1-1 1H5q-2 0-2-2V6m18 6h-5a2 2 0 0 0 0 4h5"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M3 3v6a4 4 0 0 0 8 0V3M7 3v18M20 3c-4 2-5 6-5 11h5m0-11v18"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="m5 7-2 14h18L19 7H5Zm3 3V6a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Zm-10 4v-4m0-4v.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 8h18l-5-5m5 13H3l5 5"/></symbol>
+  </svg>
+  <a class="skip" href="#eksplorasi">Lewati navigasi</a>
+  <header>
+    <div class="wrap top">
+      <a href="#ringkasan"><img src="/assets/logo.svg" alt="Costara" width="143" height="38"></a>
+      <nav id="nav" aria-label="Navigasi utama">
+        <a href="#ringkasan" aria-current="location">Ringkasan</a>
+        <a href="#eksplorasi">Eksplorasi Data</a>
+        <a href="#perbandingan">Perbandingan</a>
+        <a href="#tentang">Tentang Data</a>
+      </nav>
+      <button id="download" disabled title="Unduh seluruh data sebagai CSV"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Unduh Data</button>
+      <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu navigasi"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero grid">
+      <div class="card intro">
+        <h1>Pahami pengeluaran<br>Indonesia <em>melalui data.</em></h1>
+        <p>Jelajahi tren, pola konsumsi, dan perbedaan pengeluaran antarprovinsi dari data resmi BPS.</p>
+        <a class="button" href="#eksplorasi">Eksplorasi Data <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+      </div>
+      <aside class="card coverage" aria-label="Cakupan data">
+        <div class="row"><h2><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg> Cakupan Data</h2><span id="source">Memuat…</span></div>
+        <dl>
+          <div><dt>Provinsi</dt><dd id="count">—</dd></div>
+          <div><dt>Tahun statistik</dt><dd id="period">—</dd></div>
+        </dl>
+        <a href="#tentang"><svg class="icon" aria-hidden="true"><use href="#i-bank"/></svg> Badan Pusat Statistik <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a>
+      </aside>
+    </div>
+    <noscript>Aktifkan JavaScript untuk memuat data dan grafik.</noscript>
+    <div role="status" id="notice"><span id="message">Memuat data pengeluaran…</span> <button hidden id="retry">Coba lagi</button></div>
+    <section id="eksplorasi" aria-labelledby="summary">
+      <div class="row section-head">
+        <h2 id="summary">Ringkasan Pengeluaran</h2>
+        <div class="controls">
+          <label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Wilayah</span><select id="region" disabled><option>Wilayah</option></select></label>
+          <label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr">Tahun statistik</span><select id="year" disabled><option>Tahun statistik</option></select></label>
+          <button class="secondary" id="reset" disabled><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg> Reset</button>
+        </div>
+      </div>
+      <p id="availability" role="status"></p>
+      <div class="kpis grid" aria-live="polite">
+        <article class="card kpi"><h3><span><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg></span>Rata-rata Pengeluaran</h3><strong id="total">—</strong><p id="total-note"></p></article>
+        <article class="card kpi"><h3><span><svg class="icon" aria-hidden="true"><use href="#i-food"/></svg></span>Makanan</h3><strong id="food">—</strong><p id="food-note"></p></article>
+        <article class="card kpi"><h3><span><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></span>Bukan Makanan</h3><strong id="other">—</strong><p id="other-note"></p></article>
+        <article class="card kpi"><h3><span><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg></span>Perubahan Tahunan</h3><strong id="change">—</strong><p id="change-note"></p></article>
+      </div>
+      <div class="grid charts">
+        <article class="card panel trend">
+        <h3>Tren Pengeluaran Tahunan</h3>
+        <p id="trend-context" class="context"></p>
+        
+        <div class="plot"><canvas id="trend" role="img" aria-label="Tren Pengeluaran Tahunan" aria-describedby="trend-context trend-text"></canvas></div>
+        
+        <div class="insight"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Apa arti data ini?</strong><p id="trend-text"></p></div></div>
+      </article>
+        <article class="card panel pie">
+        <h3>Komposisi Pengeluaran</h3>
+        <p id="pie-context" class="context"></p>
+        
+        <div class="plot"><canvas id="pie" role="img" aria-label="Komposisi Pengeluaran" aria-describedby="pie-context pie-text"></canvas></div>
+        <ul id="parts"></ul>
+        <div class="insight"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Apa arti data ini?</strong><p id="pie-text"></p></div></div>
+      </article>
+        <article class="card panel rank">
+        <h3>Perbandingan Pengeluaran Antarprovinsi</h3>
+        <p id="rank-context" class="context"></p>
+        <div class="controls">
+          <label class="pick "><span class="sr">Kategori</span><select id="metric" disabled><option value="totalExpenditure">Total</option><option value="foodExpenditure">Makanan</option><option value="nonFoodExpenditure">Bukan makanan</option></select></label>
+          <label class="pick "><span class="sr">Urutan</span><select id="order" disabled><option value="desc">Tertinggi dulu</option><option value="asc">Terendah dulu</option></select></label>
+          <label class="pick "><span class="sr">Jumlah provinsi</span><select id="limit" disabled><option value="10">10 provinsi</option><option value="all">Semua provinsi</option></select></label>
+        </div>
+        <div class="plot"><canvas id="rank" role="img" aria-label="Perbandingan Pengeluaran Antarprovinsi" aria-describedby="rank-context rank-text"></canvas></div>
+        
+        <div class="insight"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Apa arti data ini?</strong><p id="rank-text"></p></div></div>
+      </article>
+      </div>
+    </section>
+    <section id="perbandingan" aria-labelledby="comparison">
+      <div class="section-head">
+        <h2 id="comparison">Perbandingan Antarwilayah</h2>
+        <p>Selisih rata-rata tidak menjamin pengeluaran pribadi akan berubah sebesar itu saat pindah.</p>
+      </div>
+      <div class="controls compare">
+        <div><label for="origin">Provinsi asal</label><label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Provinsi asal</span><select id="origin" disabled><option>Provinsi asal</option></select></label></div>
+        <button class="secondary" id="swap" aria-label="Tukar asal dan tujuan" title="Tukar asal dan tujuan" disabled><svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg></button>
+        <div><label for="destination">Provinsi tujuan</label><label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span class="sr">Provinsi tujuan</span><select id="destination" disabled><option>Provinsi tujuan</option></select></label></div>
+        <div><label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr">Tahun statistik bersama</span><select id="compare-year" disabled><option>Tahun statistik bersama</option></select></label></div>
+      </div>
+      <div class="grid pair">
+        <article class="card panel group">
+        <h3>Pengeluaran Asal dan Tujuan</h3>
+        <p id="group-context" class="context"></p>
+        
+        <div class="plot"><canvas id="group" role="img" aria-label="Pengeluaran Asal dan Tujuan" aria-describedby="group-context group-text"></canvas></div>
+        
+        <div class="insight"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Apa arti data ini?</strong><p id="group-text"></p></div></div>
+      </article>
+        <article class="card panel history">
+        <h3>Tren Perbandingan Antarprovinsi</h3>
+        <p id="history-context" class="context"></p>
+        
+        <div class="plot"><canvas id="history" role="img" aria-label="Tren Perbandingan Antarprovinsi" aria-describedby="history-context history-text"></canvas></div>
+        
+        <div class="insight"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><div><strong>Apa arti data ini?</strong><p id="history-text"></p></div></div>
+      </article>
+      </div>
+    </section>
+    <section id="tabel" class="card panel" aria-labelledby="explorer">
+      <div class="row">
+        <h2 id="explorer">Tabel Pengeluaran</h2>
+        <div class="controls">
+          <label class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">Cari wilayah dalam semua provinsi dan Indonesia</span><input id="search" type="search" placeholder="Cari wilayah…" disabled></label>
+          <label class="pick "><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="sr">Tahun statistik bersama</span><select id="table-year" disabled><option>Tahun statistik bersama</option></select></label>
+        </div>
+      </div>
+      <p class="context" id="table-description"></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Data pengeluaran, geser untuk melihat semua kolom">
+        <table aria-describedby="table-description">
+          <thead><tr>
+          <th scope="col"><button data-sort="region" disabled>Wilayah <span>↕</span></button></th>
+          <th scope="col">Tahun</th>
+          <th scope="col"><button data-sort="foodExpenditure" disabled>Makanan <span>↕</span></button></th>
+          <th scope="col"><button data-sort="nonFoodExpenditure" disabled>Bukan makanan <span>↕</span></button></th>
+          <th scope="col"><button data-sort="totalExpenditure" disabled>Total <span>↕</span></button></th>
+          </tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p id="result" role="status"></p>
+    </section>
+    <section id="tentang" class="card panel" aria-labelledby="about">
+      <h2 id="about">Tentang Data</h2>
+      <div class="grid pair">
+        <div>
+          <h3><a href="https://www.bps.go.id/" target="_blank" rel="noopener">Badan Pusat Statistik <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a> · Tabel 945</h3>
+          <p id="dataset">Rata-rata pengeluaran per kapita sebulan menurut provinsi.</p>
+          <dl id="metadata">
+            <div><dt>Sumber aktif</dt><dd id="active">—</dd></div>
+            <div><dt>Tahun terbaru</dt><dd id="latest">—</dd></div>
+            <div><dt>Pengambilan dari API</dt><dd id="retrieved">—</dd></div>
+            <div><dt>Pembuatan cadangan</dt><dd id="snapshot">—</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Cara membaca angka</h3>
+          <p>Nilai dalam rupiah nominal per orang per bulan, mencakup perkotaan dan perdesaan tanpa penyesuaian inflasi. Angka nasional berasal dari baris Indonesia di tabel BPS.</p>
+          <p>Rata-rata ini tidak menunjukkan biaya hidup minimum, anggaran pribadi, pengeluaran khusus mahasiswa atau Gen Z, pendapatan, harga sewa, upah minimum, maupun potensi penghematan saat pindah.</p>
+          <p>Persentase komposisi memakai jumlah kedua komponen. Total resmi dapat berbeda karena pembulatan. Tanda — berarti data belum tersedia.</p>
+          <ul id="warnings"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap row"><strong>Costara</strong><span>Proyek akademik Visualisasi Data · Sumber data BPS</span><a href="#ringkasan">Kembali ke atas ↑</a></footer>
+</body>
+</html>

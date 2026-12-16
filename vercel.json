@@ -1,0 +1,10 @@
+{
+  "outputDirectory": "public",
+  "buildCommand": "npm run build",
+  "functions": {
+    "api/expenditure.js": {
+      "includeFiles": "data/expenditure-fallback.json",
+      "maxDuration": 20
+    }
+  }
+}

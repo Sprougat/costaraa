@@ -1,0 +1,4754 @@
+{
+  "metadata": {
+    "tableId": 945,
+    "title": "Rata‑Rata Pengeluaran per Kapita Sebulan Untuk Makanan dan Bukan Makanan di Daerah Perkotaan dan Perdesaan Menurut Provinsi (rupiah), 2011-2025",
+    "source": "Badan Pusat Statistik",
+    "unit": "Rupiah per kapita per bulan"
+  },
+  "years": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "regions": [
+    "Indonesia",
+    "Aceh",
+    "Bali",
+    "Banten",
+    "Bengkulu",
+    "DI Yogyakarta",
+    "DKI Jakarta",
+    "Gorontalo",
+    "Jambi",
+    "Jawa Barat",
+    "Jawa Tengah",
+    "Jawa Timur",
+    "Kalimantan Barat",
+    "Kalimantan Selatan",
+    "Kalimantan Tengah",
+    "Kalimantan Timur",
+    "Kalimantan Utara",
+    "Kepulauan Bangka Belitung",
+    "Kepulauan Riau",
+    "Lampung",
+    "Maluku",
+    "Maluku Utara",
+    "Nusa Tenggara Barat",
+    "Nusa Tenggara Timur",
+    "Papua",
+    "Papua Barat",
+    "Papua Barat Daya",
+    "Papua Pegunungan",
+    "Papua Selatan",
+    "Papua Tengah",
+    "Riau",
+    "Sulawesi Barat",
+    "Sulawesi Selatan",
+    "Sulawesi Tengah",
+    "Sulawesi Tenggara",
+    "Sulawesi Utara",
+    "Sumatera Barat",
+    "Sumatera Selatan",
+    "Sumatera Utara"
+  ],
+  "records": [
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 329257,
+      "nonFoodExpenditure": 224798,
+      "totalExpenditure": 554055
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 356132,
+      "nonFoodExpenditure": 227968,
+      "totalExpenditure": 584100
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 371838,
+      "nonFoodExpenditure": 255543,
+      "totalExpenditure": 627381
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 406835,
+      "nonFoodExpenditure": 273015,
+      "totalExpenditure": 679850
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 415354,
+      "nonFoodExpenditure": 336764,
+      "totalExpenditure": 752118
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 451952,
+      "nonFoodExpenditure": 356142,
+      "totalExpenditure": 808094
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 529162,
+      "nonFoodExpenditure": 373833,
+      "totalExpenditure": 902995
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 547668,
+      "nonFoodExpenditure": 426149,
+      "totalExpenditure": 973817
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 559300,
+      "nonFoodExpenditure": 434134,
+      "totalExpenditure": 993433
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 595635,
+      "nonFoodExpenditure": 484536,
+      "totalExpenditure": 1080171
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 643591,
+      "nonFoodExpenditure": 494228,
+      "totalExpenditure": 1137819
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 668481,
+      "nonFoodExpenditure": 511652,
+      "totalExpenditure": 1180133
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 702547,
+      "nonFoodExpenditure": 523429,
+      "totalExpenditure": 1225976
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 722434,
+      "nonFoodExpenditure": 542299,
+      "totalExpenditure": 1264733
+    },
+    {
+      "region": "Aceh",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 741980,
+      "nonFoodExpenditure": 557776,
+      "totalExpenditure": 1299756
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 316343,
+      "nonFoodExpenditure": 248222,
+      "totalExpenditure": 564565
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 344467,
+      "nonFoodExpenditure": 254593,
+      "totalExpenditure": 599060
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 363363,
+      "nonFoodExpenditure": 292770,
+      "totalExpenditure": 656133
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 398932,
+      "nonFoodExpenditure": 300335,
+      "totalExpenditure": 699267
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 414566,
+      "nonFoodExpenditure": 360624,
+      "totalExpenditure": 775189
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 472220,
+      "nonFoodExpenditure": 381537,
+      "totalExpenditure": 853756
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 522766,
+      "nonFoodExpenditure": 387051,
+      "totalExpenditure": 909818
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 554754,
+      "nonFoodExpenditure": 446955,
+      "totalExpenditure": 1001709
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 576323,
+      "nonFoodExpenditure": 487641,
+      "totalExpenditure": 1063964
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 598245,
+      "nonFoodExpenditure": 526008,
+      "totalExpenditure": 1124253
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 607812,
+      "nonFoodExpenditure": 534905,
+      "totalExpenditure": 1142717
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 663927,
+      "nonFoodExpenditure": 552570,
+      "totalExpenditure": 1216497
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 707588,
+      "nonFoodExpenditure": 597752,
+      "totalExpenditure": 1305339
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 734270,
+      "nonFoodExpenditure": 606687,
+      "totalExpenditure": 1340957
+    },
+    {
+      "region": "Sumatera Utara",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 765842,
+      "nonFoodExpenditure": 632045,
+      "totalExpenditure": 1397887
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 358338,
+      "nonFoodExpenditure": 282009,
+      "totalExpenditure": 640348
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 390870,
+      "nonFoodExpenditure": 290521,
+      "totalExpenditure": 681391
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 419853,
+      "nonFoodExpenditure": 337956,
+      "totalExpenditure": 757809
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 461404,
+      "nonFoodExpenditure": 351576,
+      "totalExpenditure": 812980
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 472428,
+      "nonFoodExpenditure": 422275,
+      "totalExpenditure": 894703
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 537236,
+      "nonFoodExpenditure": 447789,
+      "totalExpenditure": 985025
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 584045,
+      "nonFoodExpenditure": 469758,
+      "totalExpenditure": 1053803
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 604871,
+      "nonFoodExpenditure": 543759,
+      "totalExpenditure": 1148630
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 609258,
+      "nonFoodExpenditure": 555621,
+      "totalExpenditure": 1164879
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 644853,
+      "nonFoodExpenditure": 590197,
+      "totalExpenditure": 1235050
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 668029,
+      "nonFoodExpenditure": 613629,
+      "totalExpenditure": 1281658
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 716262,
+      "nonFoodExpenditure": 626724,
+      "totalExpenditure": 1342986
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 747469,
+      "nonFoodExpenditure": 664354,
+      "totalExpenditure": 1411823
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 797728,
+      "nonFoodExpenditure": 683125,
+      "totalExpenditure": 1480853
+    },
+    {
+      "region": "Sumatera Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 821552,
+      "nonFoodExpenditure": 720558,
+      "totalExpenditure": 1542109
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 385949,
+      "nonFoodExpenditure": 368685,
+      "totalExpenditure": 754634
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 432511,
+      "nonFoodExpenditure": 404040,
+      "totalExpenditure": 836550
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 468503,
+      "nonFoodExpenditure": 411298,
+      "totalExpenditure": 879801
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 481965,
+      "nonFoodExpenditure": 433141,
+      "totalExpenditure": 915106
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 495322,
+      "nonFoodExpenditure": 510187,
+      "totalExpenditure": 1005509
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 556747,
+      "nonFoodExpenditure": 528018,
+      "totalExpenditure": 1084765
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 603401,
+      "nonFoodExpenditure": 517536,
+      "totalExpenditure": 1120938
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 599873,
+      "nonFoodExpenditure": 587899,
+      "totalExpenditure": 1187772
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 621748,
+      "nonFoodExpenditure": 611498,
+      "totalExpenditure": 1233245
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 668074,
+      "nonFoodExpenditure": 672373,
+      "totalExpenditure": 1340446
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 672143,
+      "nonFoodExpenditure": 670528,
+      "totalExpenditure": 1342670
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 730826,
+      "nonFoodExpenditure": 694345,
+      "totalExpenditure": 1425171
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 776145,
+      "nonFoodExpenditure": 751405,
+      "totalExpenditure": 1527549
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 824229,
+      "nonFoodExpenditure": 738936,
+      "totalExpenditure": 1563165
+    },
+    {
+      "region": "Riau",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 844678,
+      "nonFoodExpenditure": 765749,
+      "totalExpenditure": 1610427
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 324197,
+      "nonFoodExpenditure": 262589,
+      "totalExpenditure": 586786
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 336737,
+      "nonFoodExpenditure": 286641,
+      "totalExpenditure": 623378
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 377133,
+      "nonFoodExpenditure": 305275,
+      "totalExpenditure": 682409
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 403659,
+      "nonFoodExpenditure": 317342,
+      "totalExpenditure": 721001
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 428457,
+      "nonFoodExpenditure": 412239,
+      "totalExpenditure": 840696
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 464381,
+      "nonFoodExpenditure": 439908,
+      "totalExpenditure": 904289
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 538360,
+      "nonFoodExpenditure": 430865,
+      "totalExpenditure": 969225
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 555989,
+      "nonFoodExpenditure": 496432,
+      "totalExpenditure": 1052421
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 560542,
+      "nonFoodExpenditure": 508445,
+      "totalExpenditure": 1068987
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 590173,
+      "nonFoodExpenditure": 536516,
+      "totalExpenditure": 1126690
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 613753,
+      "nonFoodExpenditure": 566507,
+      "totalExpenditure": 1180260
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 663021,
+      "nonFoodExpenditure": 598816,
+      "totalExpenditure": 1261837
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 720949,
+      "nonFoodExpenditure": 703176,
+      "totalExpenditure": 1424125
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 773667,
+      "nonFoodExpenditure": 698833,
+      "totalExpenditure": 1472501
+    },
+    {
+      "region": "Jambi",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 775092,
+      "nonFoodExpenditure": 702013,
+      "totalExpenditure": 1477104
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 300453,
+      "nonFoodExpenditure": 218859,
+      "totalExpenditure": 519312
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 308027,
+      "nonFoodExpenditure": 290035,
+      "totalExpenditure": 598062
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 353213,
+      "nonFoodExpenditure": 290119,
+      "totalExpenditure": 643332
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 390807,
+      "nonFoodExpenditure": 339793,
+      "totalExpenditure": 730600
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 379945,
+      "nonFoodExpenditure": 351483,
+      "totalExpenditure": 731429
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 446364,
+      "nonFoodExpenditure": 393348,
+      "totalExpenditure": 839712
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 507673,
+      "nonFoodExpenditure": 417174,
+      "totalExpenditure": 924847
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 503297,
+      "nonFoodExpenditure": 466781,
+      "totalExpenditure": 970078
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 498929,
+      "nonFoodExpenditure": 459890,
+      "totalExpenditure": 958819
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 535136,
+      "nonFoodExpenditure": 486894,
+      "totalExpenditure": 1022030
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 579032,
+      "nonFoodExpenditure": 517376,
+      "totalExpenditure": 1096407
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 620732,
+      "nonFoodExpenditure": 528080,
+      "totalExpenditure": 1148812
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 647779,
+      "nonFoodExpenditure": 562206,
+      "totalExpenditure": 1209986
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 711510,
+      "nonFoodExpenditure": 577490,
+      "totalExpenditure": 1289001
+    },
+    {
+      "region": "Sumatera Selatan",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 691256,
+      "nonFoodExpenditure": 592283,
+      "totalExpenditure": 1283538
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 294975,
+      "nonFoodExpenditure": 237717,
+      "totalExpenditure": 532692
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 330123,
+      "nonFoodExpenditure": 235436,
+      "totalExpenditure": 565559
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 348161,
+      "nonFoodExpenditure": 306290,
+      "totalExpenditure": 654451
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 384146,
+      "nonFoodExpenditure": 321685,
+      "totalExpenditure": 705831
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 413263,
+      "nonFoodExpenditure": 397815,
+      "totalExpenditure": 811077
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 447384,
+      "nonFoodExpenditure": 447410,
+      "totalExpenditure": 894794
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 523329,
+      "nonFoodExpenditure": 467580,
+      "totalExpenditure": 990909
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 548879,
+      "nonFoodExpenditure": 558899,
+      "totalExpenditure": 1107778
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 542423,
+      "nonFoodExpenditure": 553927,
+      "totalExpenditure": 1096350
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 573500,
+      "nonFoodExpenditure": 566575,
+      "totalExpenditure": 1140075
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 580273,
+      "nonFoodExpenditure": 558299,
+      "totalExpenditure": 1138572
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 626209,
+      "nonFoodExpenditure": 570275,
+      "totalExpenditure": 1196484
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 679166,
+      "nonFoodExpenditure": 653392,
+      "totalExpenditure": 1332558
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 724415,
+      "nonFoodExpenditure": 691561,
+      "totalExpenditure": 1415976
+    },
+    {
+      "region": "Bengkulu",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 740786,
+      "nonFoodExpenditure": 757958,
+      "totalExpenditure": 1498744
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 261519,
+      "nonFoodExpenditure": 228662,
+      "totalExpenditure": 490180
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 283870,
+      "nonFoodExpenditure": 233840,
+      "totalExpenditure": 517710
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 314408,
+      "nonFoodExpenditure": 259226,
+      "totalExpenditure": 573634
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 340844,
+      "nonFoodExpenditure": 287666,
+      "totalExpenditure": 628510
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 382368,
+      "nonFoodExpenditure": 358838,
+      "totalExpenditure": 741206
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 412617,
+      "nonFoodExpenditure": 376444,
+      "totalExpenditure": 789061
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 467940,
+      "nonFoodExpenditure": 381353,
+      "totalExpenditure": 849293
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 478452,
+      "nonFoodExpenditure": 444186,
+      "totalExpenditure": 922638
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 484800,
+      "nonFoodExpenditure": 444224,
+      "totalExpenditure": 929024
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 503976,
+      "nonFoodExpenditure": 470448,
+      "totalExpenditure": 974424
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 539964,
+      "nonFoodExpenditure": 490615,
+      "totalExpenditure": 1030579
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 575673,
+      "nonFoodExpenditure": 499315,
+      "totalExpenditure": 1074987
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 627879,
+      "nonFoodExpenditure": 575138,
+      "totalExpenditure": 1203017
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 656937,
+      "nonFoodExpenditure": 544537,
+      "totalExpenditure": 1201473
+    },
+    {
+      "region": "Lampung",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 663740,
+      "nonFoodExpenditure": 575873,
+      "totalExpenditure": 1239613
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 391606,
+      "nonFoodExpenditure": 345039,
+      "totalExpenditure": 736645
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 418496,
+      "nonFoodExpenditure": 400200,
+      "totalExpenditure": 818697
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 491121,
+      "nonFoodExpenditure": 448605,
+      "totalExpenditure": 939726
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 551960,
+      "nonFoodExpenditure": 495751,
+      "totalExpenditure": 1047711
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 578812,
+      "nonFoodExpenditure": 539290,
+      "totalExpenditure": 1118101
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 596381,
+      "nonFoodExpenditure": 615498,
+      "totalExpenditure": 1211879
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 721045,
+      "nonFoodExpenditure": 639949,
+      "totalExpenditure": 1360994
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 710401,
+      "nonFoodExpenditure": 709094,
+      "totalExpenditure": 1419495
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 751641,
+      "nonFoodExpenditure": 758333,
+      "totalExpenditure": 1509974
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 771121,
+      "nonFoodExpenditure": 730723,
+      "totalExpenditure": 1501844
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 783204,
+      "nonFoodExpenditure": 748970,
+      "totalExpenditure": 1532174
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 881622,
+      "nonFoodExpenditure": 772658,
+      "totalExpenditure": 1654281
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 879797,
+      "nonFoodExpenditure": 847753,
+      "totalExpenditure": 1727550
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 929142,
+      "nonFoodExpenditure": 863932,
+      "totalExpenditure": 1793074
+    },
+    {
+      "region": "Kepulauan Bangka Belitung",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 915697,
+      "nonFoodExpenditure": 849854,
+      "totalExpenditure": 1765551
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 431248,
+      "nonFoodExpenditure": 473543,
+      "totalExpenditure": 904790
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 470371,
+      "nonFoodExpenditure": 527422,
+      "totalExpenditure": 997793
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 508569,
+      "nonFoodExpenditure": 591696,
+      "totalExpenditure": 1100265
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 574814,
+      "nonFoodExpenditure": 696748,
+      "totalExpenditure": 1271562
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 602071,
+      "nonFoodExpenditure": 742641,
+      "totalExpenditure": 1344712
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 681525,
+      "nonFoodExpenditure": 783597,
+      "totalExpenditure": 1465121
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 759544,
+      "nonFoodExpenditure": 805334,
+      "totalExpenditure": 1564877
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 747944,
+      "nonFoodExpenditure": 826448,
+      "totalExpenditure": 1574392
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 789057,
+      "nonFoodExpenditure": 989093,
+      "totalExpenditure": 1778150
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 800424,
+      "nonFoodExpenditure": 973097,
+      "totalExpenditure": 1773521
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 828206,
+      "nonFoodExpenditure": 1027089,
+      "totalExpenditure": 1855296
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 846222,
+      "nonFoodExpenditure": 985479,
+      "totalExpenditure": 1831700
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 863530,
+      "nonFoodExpenditure": 1126172,
+      "totalExpenditure": 1989703
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 938634,
+      "nonFoodExpenditure": 1170437,
+      "totalExpenditure": 2109071
+    },
+    {
+      "region": "Kepulauan Riau",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 1063897,
+      "nonFoodExpenditure": 1404422,
+      "totalExpenditure": 2468319
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 457669,
+      "nonFoodExpenditure": 898019,
+      "totalExpenditure": 1355688
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 519028,
+      "nonFoodExpenditure": 884071,
+      "totalExpenditure": 1403098
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 603269,
+      "nonFoodExpenditure": 925160,
+      "totalExpenditure": 1528429
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 623186,
+      "nonFoodExpenditure": 1085089,
+      "totalExpenditure": 1708275
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 615486,
+      "nonFoodExpenditure": 1157945,
+      "totalExpenditure": 1773431
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 692207,
+      "nonFoodExpenditure": 1184441,
+      "totalExpenditure": 1876648
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 797828,
+      "nonFoodExpenditure": 1199618,
+      "totalExpenditure": 1997446
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 847847,
+      "nonFoodExpenditure": 1191310,
+      "totalExpenditure": 2039157
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 877449,
+      "nonFoodExpenditure": 1278664,
+      "totalExpenditure": 2156112
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 944687,
+      "nonFoodExpenditure": 1313304,
+      "totalExpenditure": 2257991
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 923933,
+      "nonFoodExpenditure": 1412497,
+      "totalExpenditure": 2336429
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 953321,
+      "nonFoodExpenditure": 1572026,
+      "totalExpenditure": 2525347
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 1055896,
+      "nonFoodExpenditure": 1735820,
+      "totalExpenditure": 2791716
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 1108228,
+      "nonFoodExpenditure": 1686257,
+      "totalExpenditure": 2794485
+    },
+    {
+      "region": "DKI Jakarta",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 1153404,
+      "nonFoodExpenditure": 1809008,
+      "totalExpenditure": 2962412
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 297590,
+      "nonFoodExpenditure": 311118,
+      "totalExpenditure": 608708
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 340757,
+      "nonFoodExpenditure": 310270,
+      "totalExpenditure": 651026
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 371881,
+      "nonFoodExpenditure": 354946,
+      "totalExpenditure": 726828
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 380224,
+      "nonFoodExpenditure": 413592,
+      "totalExpenditure": 793816
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 425883,
+      "nonFoodExpenditure": 471012,
+      "totalExpenditure": 896895
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 477814,
+      "nonFoodExpenditure": 506063,
+      "totalExpenditure": 983877
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 562767,
+      "nonFoodExpenditure": 540571,
+      "totalExpenditure": 1103337
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 600967,
+      "nonFoodExpenditure": 617112,
+      "totalExpenditure": 1218079
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 629741,
+      "nonFoodExpenditure": 637136,
+      "totalExpenditure": 1266877
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 655838,
+      "nonFoodExpenditure": 669122,
+      "totalExpenditure": 1324960
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 677383,
+      "nonFoodExpenditure": 695276,
+      "totalExpenditure": 1372659
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 708390,
+      "nonFoodExpenditure": 729004,
+      "totalExpenditure": 1437394
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 761832,
+      "nonFoodExpenditure": 805834,
+      "totalExpenditure": 1567666
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 803842,
+      "nonFoodExpenditure": 829190,
+      "totalExpenditure": 1633032
+    },
+    {
+      "region": "Jawa Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 832486,
+      "nonFoodExpenditure": 891881,
+      "totalExpenditure": 1724367
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 229775,
+      "nonFoodExpenditure": 234132,
+      "totalExpenditure": 463907
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 262761,
+      "nonFoodExpenditure": 239459,
+      "totalExpenditure": 502220
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 281921,
+      "nonFoodExpenditure": 277792,
+      "totalExpenditure": 559713
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 319872,
+      "nonFoodExpenditure": 306173,
+      "totalExpenditure": 626045
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 330646,
+      "nonFoodExpenditure": 365211,
+      "totalExpenditure": 695856
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 371605,
+      "nonFoodExpenditure": 385115,
+      "totalExpenditure": 756720
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 421515,
+      "nonFoodExpenditure": 405709,
+      "totalExpenditure": 827223
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 460891,
+      "nonFoodExpenditure": 477690,
+      "totalExpenditure": 938581
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 469421,
+      "nonFoodExpenditure": 486982,
+      "totalExpenditure": 956403
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 496173,
+      "nonFoodExpenditure": 522314,
+      "totalExpenditure": 1018487
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 519009,
+      "nonFoodExpenditure": 529600,
+      "totalExpenditure": 1048609
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 572808,
+      "nonFoodExpenditure": 548986,
+      "totalExpenditure": 1121794
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 601528,
+      "nonFoodExpenditure": 608378,
+      "totalExpenditure": 1209906
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 647311,
+      "nonFoodExpenditure": 624368,
+      "totalExpenditure": 1271678
+    },
+    {
+      "region": "Jawa Tengah",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 667536,
+      "nonFoodExpenditure": 669491,
+      "totalExpenditure": 1337028
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 276323,
+      "nonFoodExpenditure": 348721,
+      "totalExpenditure": 625043
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 327241,
+      "nonFoodExpenditure": 373055,
+      "totalExpenditure": 700296
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 353778,
+      "nonFoodExpenditure": 423630,
+      "totalExpenditure": 777409
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 335550,
+      "nonFoodExpenditure": 444796,
+      "totalExpenditure": 780346
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 365012,
+      "nonFoodExpenditure": 563591,
+      "totalExpenditure": 928602
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 434004,
+      "nonFoodExpenditure": 636958,
+      "totalExpenditure": 1070962
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 490249,
+      "nonFoodExpenditure": 649918,
+      "totalExpenditure": 1140166
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 529012,
+      "nonFoodExpenditure": 773649,
+      "totalExpenditure": 1302661
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 546445,
+      "nonFoodExpenditure": 793281,
+      "totalExpenditure": 1339726
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 579279,
+      "nonFoodExpenditure": 832693,
+      "totalExpenditure": 1411972
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 594622,
+      "nonFoodExpenditure": 823248,
+      "totalExpenditure": 1417870
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 628845,
+      "nonFoodExpenditure": 851530,
+      "totalExpenditure": 1480374
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 722132,
+      "nonFoodExpenditure": 1009428,
+      "totalExpenditure": 1731560
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 748182,
+      "nonFoodExpenditure": 1010683,
+      "totalExpenditure": 1758865
+    },
+    {
+      "region": "DI Yogyakarta",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 766284,
+      "nonFoodExpenditure": 1076928,
+      "totalExpenditure": 1843212
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 245743,
+      "nonFoodExpenditure": 240683,
+      "totalExpenditure": 486426
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 255081,
+      "nonFoodExpenditure": 243014,
+      "totalExpenditure": 498094
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 286962,
+      "nonFoodExpenditure": 284790,
+      "totalExpenditure": 571752
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 339175,
+      "nonFoodExpenditure": 320664,
+      "totalExpenditure": 659839
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 380993,
+      "nonFoodExpenditure": 449479,
+      "totalExpenditure": 830472
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 427191,
+      "nonFoodExpenditure": 443221,
+      "totalExpenditure": 870412
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 476861,
+      "nonFoodExpenditure": 461940,
+      "totalExpenditure": 938801
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 502761,
+      "nonFoodExpenditure": 503317,
+      "totalExpenditure": 1006078
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 502892,
+      "nonFoodExpenditure": 533285,
+      "totalExpenditure": 1036177
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 521577,
+      "nonFoodExpenditure": 542805,
+      "totalExpenditure": 1064382
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 557791,
+      "nonFoodExpenditure": 555211,
+      "totalExpenditure": 1113002
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 600848,
+      "nonFoodExpenditure": 564290,
+      "totalExpenditure": 1165138
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 657408,
+      "nonFoodExpenditure": 666078,
+      "totalExpenditure": 1323486
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 689148,
+      "nonFoodExpenditure": 667796,
+      "totalExpenditure": 1356943
+    },
+    {
+      "region": "Jawa Timur",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 715989,
+      "nonFoodExpenditure": 703152,
+      "totalExpenditure": 1419140
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 328623,
+      "nonFoodExpenditure": 365364,
+      "totalExpenditure": 693987
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 370088,
+      "nonFoodExpenditure": 349359,
+      "totalExpenditure": 719447
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 420422,
+      "nonFoodExpenditure": 379454,
+      "totalExpenditure": 799876
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 455522,
+      "nonFoodExpenditure": 445242,
+      "totalExpenditure": 900764
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 483956,
+      "nonFoodExpenditure": 548390,
+      "totalExpenditure": 1032346
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 532389,
+      "nonFoodExpenditure": 602867,
+      "totalExpenditure": 1135256
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 623084,
+      "nonFoodExpenditure": 628887,
+      "totalExpenditure": 1251972
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 672918,
+      "nonFoodExpenditure": 711628,
+      "totalExpenditure": 1384546
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 702322,
+      "nonFoodExpenditure": 724060,
+      "totalExpenditure": 1426382
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 756673,
+      "nonFoodExpenditure": 760371,
+      "totalExpenditure": 1517044
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 744893,
+      "nonFoodExpenditure": 766363,
+      "totalExpenditure": 1511257
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 830111,
+      "nonFoodExpenditure": 789461,
+      "totalExpenditure": 1619572
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 847452,
+      "nonFoodExpenditure": 896235,
+      "totalExpenditure": 1743687
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 873268,
+      "nonFoodExpenditure": 898894,
+      "totalExpenditure": 1772162
+    },
+    {
+      "region": "Banten",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 870648,
+      "nonFoodExpenditure": 879898,
+      "totalExpenditure": 1750546
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 326490,
+      "nonFoodExpenditure": 459132,
+      "totalExpenditure": 785622
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 330963,
+      "nonFoodExpenditure": 554979,
+      "totalExpenditure": 885942
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 449048,
+      "nonFoodExpenditure": 559852,
+      "totalExpenditure": 1008900
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 471149,
+      "nonFoodExpenditure": 606730,
+      "totalExpenditure": 1077879
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 421577,
+      "nonFoodExpenditure": 623568,
+      "totalExpenditure": 1045145
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 465993,
+      "nonFoodExpenditure": 633569,
+      "totalExpenditure": 1099561
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 569168,
+      "nonFoodExpenditure": 762917,
+      "totalExpenditure": 1332085
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 599976,
+      "nonFoodExpenditure": 767056,
+      "totalExpenditure": 1367032
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 609181,
+      "nonFoodExpenditure": 777972,
+      "totalExpenditure": 1387154
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 675146,
+      "nonFoodExpenditure": 834520,
+      "totalExpenditure": 1509666
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 628472,
+      "nonFoodExpenditure": 840152,
+      "totalExpenditure": 1468624
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 609855,
+      "nonFoodExpenditure": 832754,
+      "totalExpenditure": 1442610
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 729755,
+      "nonFoodExpenditure": 1011768,
+      "totalExpenditure": 1741523
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 804982,
+      "nonFoodExpenditure": 1067778,
+      "totalExpenditure": 1872760
+    },
+    {
+      "region": "Bali",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 827210,
+      "nonFoodExpenditure": 1137408,
+      "totalExpenditure": 1964618
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 248690,
+      "nonFoodExpenditure": 195940,
+      "totalExpenditure": 444630
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 291176,
+      "nonFoodExpenditure": 234901,
+      "totalExpenditure": 484661
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 316656,
+      "nonFoodExpenditure": 231092,
+      "totalExpenditure": 547748
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 366885,
+      "nonFoodExpenditure": 269134,
+      "totalExpenditure": 636019
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 355034,
+      "nonFoodExpenditure": 313465,
+      "totalExpenditure": 668499
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 410112,
+      "nonFoodExpenditure": 350529,
+      "totalExpenditure": 760641
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 457616,
+      "nonFoodExpenditure": 363436,
+      "totalExpenditure": 821052
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 525091,
+      "nonFoodExpenditure": 393108,
+      "totalExpenditure": 918199
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 539864,
+      "nonFoodExpenditure": 489587,
+      "totalExpenditure": 1029451
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 574202,
+      "nonFoodExpenditure": 515561,
+      "totalExpenditure": 1089764
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 637898,
+      "nonFoodExpenditure": 559650,
+      "totalExpenditure": 1197548
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 666966,
+      "nonFoodExpenditure": 493696,
+      "totalExpenditure": 1160662
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 711180,
+      "nonFoodExpenditure": 549640,
+      "totalExpenditure": 1260820
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 730071,
+      "nonFoodExpenditure": 547068,
+      "totalExpenditure": 1277139
+    },
+    {
+      "region": "Nusa Tenggara Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 762911,
+      "nonFoodExpenditure": 639207,
+      "totalExpenditure": 1402118
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 222575,
+      "nonFoodExpenditure": 161451,
+      "totalExpenditure": 384025
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 228660,
+      "nonFoodExpenditure": 168451,
+      "totalExpenditure": 397111
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 240207,
+      "nonFoodExpenditure": 191846,
+      "totalExpenditure": 432053
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 267584,
+      "nonFoodExpenditure": 225504,
+      "totalExpenditure": 493088
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 298180,
+      "nonFoodExpenditure": 235710,
+      "totalExpenditure": 533891
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 312312,
+      "nonFoodExpenditure": 264315,
+      "totalExpenditure": 576627
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 399251,
+      "nonFoodExpenditure": 282232,
+      "totalExpenditure": 681484
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 402922,
+      "nonFoodExpenditure": 301832,
+      "totalExpenditure": 704754
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 429498,
+      "nonFoodExpenditure": 321195,
+      "totalExpenditure": 750693
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 442700,
+      "nonFoodExpenditure": 351661,
+      "totalExpenditure": 794361
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 468252,
+      "nonFoodExpenditure": 372106,
+      "totalExpenditure": 840359
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 480749,
+      "nonFoodExpenditure": 403353,
+      "totalExpenditure": 884102
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 516672,
+      "nonFoodExpenditure": 444700,
+      "totalExpenditure": 961372
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 541265,
+      "nonFoodExpenditure": 434589,
+      "totalExpenditure": 975854
+    },
+    {
+      "region": "Nusa Tenggara Timur",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 559895,
+      "nonFoodExpenditure": 468980,
+      "totalExpenditure": 1028875
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 312711,
+      "nonFoodExpenditure": 274022,
+      "totalExpenditure": 586732
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 351590,
+      "nonFoodExpenditure": 261683,
+      "totalExpenditure": 613273
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 367018,
+      "nonFoodExpenditure": 305193,
+      "totalExpenditure": 672211
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 420130,
+      "nonFoodExpenditure": 366581,
+      "totalExpenditure": 786711
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 426381,
+      "nonFoodExpenditure": 356668,
+      "totalExpenditure": 783050
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 451222,
+      "nonFoodExpenditure": 409006,
+      "totalExpenditure": 860227
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 519469,
+      "nonFoodExpenditure": 409666,
+      "totalExpenditure": 929135
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 535534,
+      "nonFoodExpenditure": 493138,
+      "totalExpenditure": 1028672
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 561142,
+      "nonFoodExpenditure": 519227,
+      "totalExpenditure": 1080370
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 584259,
+      "nonFoodExpenditure": 540804,
+      "totalExpenditure": 1125063
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 603291,
+      "nonFoodExpenditure": 559767,
+      "totalExpenditure": 1163058
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 666066,
+      "nonFoodExpenditure": 566552,
+      "totalExpenditure": 1232618
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 695043,
+      "nonFoodExpenditure": 650509,
+      "totalExpenditure": 1345552
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 735785,
+      "nonFoodExpenditure": 652292,
+      "totalExpenditure": 1388077
+    },
+    {
+      "region": "Kalimantan Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 779641,
+      "nonFoodExpenditure": 690293,
+      "totalExpenditure": 1469934
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 375767,
+      "nonFoodExpenditure": 267100,
+      "totalExpenditure": 642867
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 388822,
+      "nonFoodExpenditure": 310905,
+      "totalExpenditure": 699727
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 418274,
+      "nonFoodExpenditure": 366590,
+      "totalExpenditure": 784864
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 495159,
+      "nonFoodExpenditure": 405540,
+      "totalExpenditure": 900699
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 494858,
+      "nonFoodExpenditure": 425928,
+      "totalExpenditure": 920786
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 546306,
+      "nonFoodExpenditure": 498464,
+      "totalExpenditure": 1044770
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 621622,
+      "nonFoodExpenditure": 513358,
+      "totalExpenditure": 1134979
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 632493,
+      "nonFoodExpenditure": 591814,
+      "totalExpenditure": 1224307
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 650759,
+      "nonFoodExpenditure": 636442,
+      "totalExpenditure": 1287201
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 675948,
+      "nonFoodExpenditure": 657370,
+      "totalExpenditure": 1333318
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 713145,
+      "nonFoodExpenditure": 682681,
+      "totalExpenditure": 1395826
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 762634,
+      "nonFoodExpenditure": 679661,
+      "totalExpenditure": 1442295
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 787550,
+      "nonFoodExpenditure": 738235,
+      "totalExpenditure": 1525785
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 835243,
+      "nonFoodExpenditure": 755448,
+      "totalExpenditure": 1590691
+    },
+    {
+      "region": "Kalimantan Tengah",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 849309,
+      "nonFoodExpenditure": 746856,
+      "totalExpenditure": 1596165
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 373301,
+      "nonFoodExpenditure": 326116,
+      "totalExpenditure": 699417
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 380306,
+      "nonFoodExpenditure": 371527,
+      "totalExpenditure": 751833
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 440803,
+      "nonFoodExpenditure": 373123,
+      "totalExpenditure": 813926
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 456699,
+      "nonFoodExpenditure": 423726,
+      "totalExpenditure": 880425
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 470450,
+      "nonFoodExpenditure": 485707,
+      "totalExpenditure": 956156
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 531127,
+      "nonFoodExpenditure": 516120,
+      "totalExpenditure": 1047247
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 612237,
+      "nonFoodExpenditure": 545569,
+      "totalExpenditure": 1157806
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 626241,
+      "nonFoodExpenditure": 600228,
+      "totalExpenditure": 1226469
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 628902,
+      "nonFoodExpenditure": 621460,
+      "totalExpenditure": 1250362
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 675979,
+      "nonFoodExpenditure": 659478,
+      "totalExpenditure": 1335457
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 701228,
+      "nonFoodExpenditure": 682572,
+      "totalExpenditure": 1383800
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 727961,
+      "nonFoodExpenditure": 679758,
+      "totalExpenditure": 1407719
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 747955,
+      "nonFoodExpenditure": 709390,
+      "totalExpenditure": 1457344
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 799948,
+      "nonFoodExpenditure": 734092,
+      "totalExpenditure": 1534039
+    },
+    {
+      "region": "Kalimantan Selatan",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 827593,
+      "nonFoodExpenditure": 775909,
+      "totalExpenditure": 1603501
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 405490,
+      "nonFoodExpenditure": 488554,
+      "totalExpenditure": 894044
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 450614,
+      "nonFoodExpenditure": 498538,
+      "totalExpenditure": 949152
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 477325,
+      "nonFoodExpenditure": 588592,
+      "totalExpenditure": 1065917
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 516036,
+      "nonFoodExpenditure": 611364,
+      "totalExpenditure": 1127400
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 549351,
+      "nonFoodExpenditure": 644291,
+      "totalExpenditure": 1193642
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 587920,
+      "nonFoodExpenditure": 709006,
+      "totalExpenditure": 1296926
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 663535,
+      "nonFoodExpenditure": 780393,
+      "totalExpenditure": 1443928
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 702905,
+      "nonFoodExpenditure": 857449,
+      "totalExpenditure": 1560354
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 724423,
+      "nonFoodExpenditure": 893217,
+      "totalExpenditure": 1617640
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 790469,
+      "nonFoodExpenditure": 963725,
+      "totalExpenditure": 1754195
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 736465,
+      "nonFoodExpenditure": 982146,
+      "totalExpenditure": 1718611
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 813448,
+      "nonFoodExpenditure": 984038,
+      "totalExpenditure": 1797486
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 885069,
+      "nonFoodExpenditure": 1095206,
+      "totalExpenditure": 1980275
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 925954,
+      "nonFoodExpenditure": 1116838,
+      "totalExpenditure": 2042791
+    },
+    {
+      "region": "Kalimantan Timur",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 956141,
+      "nonFoodExpenditure": 1161212,
+      "totalExpenditure": 2117354
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 511272,
+      "nonFoodExpenditure": 533332,
+      "totalExpenditure": 1044605
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 549467,
+      "nonFoodExpenditure": 608307,
+      "totalExpenditure": 1157774
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 667280,
+      "nonFoodExpenditure": 636486,
+      "totalExpenditure": 1303766
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 671612,
+      "nonFoodExpenditure": 742961,
+      "totalExpenditure": 1414573
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 717752,
+      "nonFoodExpenditure": 738195,
+      "totalExpenditure": 1455947
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 743894,
+      "nonFoodExpenditure": 801796,
+      "totalExpenditure": 1545689
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 742834,
+      "nonFoodExpenditure": 811876,
+      "totalExpenditure": 1554710
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 758431,
+      "nonFoodExpenditure": 811755,
+      "totalExpenditure": 1570186
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 801219,
+      "nonFoodExpenditure": 892358,
+      "totalExpenditure": 1693577
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 833209,
+      "nonFoodExpenditure": 824833,
+      "totalExpenditure": 1658042
+    },
+    {
+      "region": "Kalimantan Utara",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 838916,
+      "nonFoodExpenditure": 887535,
+      "totalExpenditure": 1726451
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 306126,
+      "nonFoodExpenditure": 311543,
+      "totalExpenditure": 617669
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 344033,
+      "nonFoodExpenditure": 342066,
+      "totalExpenditure": 686099
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 379814,
+      "nonFoodExpenditure": 375941,
+      "totalExpenditure": 755755
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 395996,
+      "nonFoodExpenditure": 399039,
+      "totalExpenditure": 795035
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 426278,
+      "nonFoodExpenditure": 394149,
+      "totalExpenditure": 820426
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 484938,
+      "nonFoodExpenditure": 472520,
+      "totalExpenditure": 957458
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 594833,
+      "nonFoodExpenditure": 511880,
+      "totalExpenditure": 1106713
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 560514,
+      "nonFoodExpenditure": 601014,
+      "totalExpenditure": 1161528
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 568055,
+      "nonFoodExpenditure": 582728,
+      "totalExpenditure": 1150783
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 590062,
+      "nonFoodExpenditure": 621777,
+      "totalExpenditure": 1211839
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 612972,
+      "nonFoodExpenditure": 598708,
+      "totalExpenditure": 1211680
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 674114,
+      "nonFoodExpenditure": 562591,
+      "totalExpenditure": 1236706
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 670957,
+      "nonFoodExpenditure": 644219,
+      "totalExpenditure": 1315176
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 717919,
+      "nonFoodExpenditure": 664510,
+      "totalExpenditure": 1382429
+    },
+    {
+      "region": "Sulawesi Utara",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 718423,
+      "nonFoodExpenditure": 692081,
+      "totalExpenditure": 1410504
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 287260,
+      "nonFoodExpenditure": 251815,
+      "totalExpenditure": 539076
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 313730,
+      "nonFoodExpenditure": 270612,
+      "totalExpenditure": 584341
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 320823,
+      "nonFoodExpenditure": 327732,
+      "totalExpenditure": 648554
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 360961,
+      "nonFoodExpenditure": 339112,
+      "totalExpenditure": 700073
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 383546,
+      "nonFoodExpenditure": 377066,
+      "totalExpenditure": 760612
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 420182,
+      "nonFoodExpenditure": 422730,
+      "totalExpenditure": 842912
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 480987,
+      "nonFoodExpenditure": 437362,
+      "totalExpenditure": 918349
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 474811,
+      "nonFoodExpenditure": 465824,
+      "totalExpenditure": 940635
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 505608,
+      "nonFoodExpenditure": 478032,
+      "totalExpenditure": 983641
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 516839,
+      "nonFoodExpenditure": 518938,
+      "totalExpenditure": 1035777
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 512309,
+      "nonFoodExpenditure": 539396,
+      "totalExpenditure": 1051706
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 561739,
+      "nonFoodExpenditure": 521940,
+      "totalExpenditure": 1083679
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 602468,
+      "nonFoodExpenditure": 571212,
+      "totalExpenditure": 1173679
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 644418,
+      "nonFoodExpenditure": 587035,
+      "totalExpenditure": 1231453
+    },
+    {
+      "region": "Sulawesi Tengah",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 648896,
+      "nonFoodExpenditure": 607498,
+      "totalExpenditure": 1256394
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 260240,
+      "nonFoodExpenditure": 246083,
+      "totalExpenditure": 506323
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 286410,
+      "nonFoodExpenditure": 266914,
+      "totalExpenditure": 553324
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 302903,
+      "nonFoodExpenditure": 296559,
+      "totalExpenditure": 599462
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 330220,
+      "nonFoodExpenditure": 314078,
+      "totalExpenditure": 644298
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 359187,
+      "nonFoodExpenditure": 387580,
+      "totalExpenditure": 746767
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 407389,
+      "nonFoodExpenditure": 452140,
+      "totalExpenditure": 859529
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 450618,
+      "nonFoodExpenditure": 477290,
+      "totalExpenditure": 927908
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 495465,
+      "nonFoodExpenditure": 520779,
+      "totalExpenditure": 1016244
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 487934,
+      "nonFoodExpenditure": 534484,
+      "totalExpenditure": 1022418
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 516183,
+      "nonFoodExpenditure": 541681,
+      "totalExpenditure": 1057864
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 533482,
+      "nonFoodExpenditure": 570615,
+      "totalExpenditure": 1104097
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 566224,
+      "nonFoodExpenditure": 576388,
+      "totalExpenditure": 1142612
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 597180,
+      "nonFoodExpenditure": 655371,
+      "totalExpenditure": 1252551
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 636655,
+      "nonFoodExpenditure": 646426,
+      "totalExpenditure": 1283081
+    },
+    {
+      "region": "Sulawesi Selatan",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 664456,
+      "nonFoodExpenditure": 694365,
+      "totalExpenditure": 1358821
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 240739,
+      "nonFoodExpenditure": 239546,
+      "totalExpenditure": 480285
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 271348,
+      "nonFoodExpenditure": 260151,
+      "totalExpenditure": 531498
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 284683,
+      "nonFoodExpenditure": 281806,
+      "totalExpenditure": 566489
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 291923,
+      "nonFoodExpenditure": 308698,
+      "totalExpenditure": 600621
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 329208,
+      "nonFoodExpenditure": 344281,
+      "totalExpenditure": 673488
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 371733,
+      "nonFoodExpenditure": 434835,
+      "totalExpenditure": 806568
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 409857,
+      "nonFoodExpenditure": 443863,
+      "totalExpenditure": 853720
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 457497,
+      "nonFoodExpenditure": 512253,
+      "totalExpenditure": 969750
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 475215,
+      "nonFoodExpenditure": 546075,
+      "totalExpenditure": 1021290
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 506740,
+      "nonFoodExpenditure": 531060,
+      "totalExpenditure": 1037799
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 509723,
+      "nonFoodExpenditure": 560770,
+      "totalExpenditure": 1070493
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 535048,
+      "nonFoodExpenditure": 576547,
+      "totalExpenditure": 1111595
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 561452,
+      "nonFoodExpenditure": 611288,
+      "totalExpenditure": 1172739
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 604047,
+      "nonFoodExpenditure": 623116,
+      "totalExpenditure": 1227163
+    },
+    {
+      "region": "Sulawesi Tenggara",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 650919,
+      "nonFoodExpenditure": 674166,
+      "totalExpenditure": 1325085
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 256106,
+      "nonFoodExpenditure": 260141,
+      "totalExpenditure": 516247
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 269533,
+      "nonFoodExpenditure": 272686,
+      "totalExpenditure": 542220
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 276334,
+      "nonFoodExpenditure": 303937,
+      "totalExpenditure": 580271
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 338353,
+      "nonFoodExpenditure": 305658,
+      "totalExpenditure": 644011
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 326512,
+      "nonFoodExpenditure": 340889,
+      "totalExpenditure": 667401
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 380934,
+      "nonFoodExpenditure": 393591,
+      "totalExpenditure": 774525
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 441999,
+      "nonFoodExpenditure": 456384,
+      "totalExpenditure": 898383
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 423926,
+      "nonFoodExpenditure": 475802,
+      "totalExpenditure": 899728
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 452958,
+      "nonFoodExpenditure": 549906,
+      "totalExpenditure": 1002864
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 476069,
+      "nonFoodExpenditure": 592213,
+      "totalExpenditure": 1068282
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 529729,
+      "nonFoodExpenditure": 616061,
+      "totalExpenditure": 1145790
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 534461,
+      "nonFoodExpenditure": 608535,
+      "totalExpenditure": 1142997
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 590966,
+      "nonFoodExpenditure": 637927,
+      "totalExpenditure": 1228893
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 620823,
+      "nonFoodExpenditure": 641446,
+      "totalExpenditure": 1262268
+    },
+    {
+      "region": "Gorontalo",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 650308,
+      "nonFoodExpenditure": 665429,
+      "totalExpenditure": 1315738
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 225501,
+      "nonFoodExpenditure": 156289,
+      "totalExpenditure": 381790
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 236901,
+      "nonFoodExpenditure": 180012,
+      "totalExpenditure": 416912
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 278355,
+      "nonFoodExpenditure": 198103,
+      "totalExpenditure": 476458
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 280751,
+      "nonFoodExpenditure": 237973,
+      "totalExpenditure": 518724
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 330890,
+      "nonFoodExpenditure": 284601,
+      "totalExpenditure": 615491
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 357586,
+      "nonFoodExpenditure": 328356,
+      "totalExpenditure": 685941
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 393943,
+      "nonFoodExpenditure": 328683,
+      "totalExpenditure": 722626
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 433929,
+      "nonFoodExpenditure": 385717,
+      "totalExpenditure": 819646
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 445427,
+      "nonFoodExpenditure": 395586,
+      "totalExpenditure": 841013
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 457059,
+      "nonFoodExpenditure": 436701,
+      "totalExpenditure": 893761
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 453031,
+      "nonFoodExpenditure": 439349,
+      "totalExpenditure": 892380
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 491876,
+      "nonFoodExpenditure": 464029,
+      "totalExpenditure": 955905
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 530104,
+      "nonFoodExpenditure": 506416,
+      "totalExpenditure": 1036520
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 579734,
+      "nonFoodExpenditure": 529855,
+      "totalExpenditure": 1109589
+    },
+    {
+      "region": "Sulawesi Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 575436,
+      "nonFoodExpenditure": 493877,
+      "totalExpenditure": 1069314
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 283407,
+      "nonFoodExpenditure": 281304,
+      "totalExpenditure": 564711
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 320271,
+      "nonFoodExpenditure": 276893,
+      "totalExpenditure": 597163
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 336750,
+      "nonFoodExpenditure": 312764,
+      "totalExpenditure": 649515
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 388284,
+      "nonFoodExpenditure": 360381,
+      "totalExpenditure": 748665
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 420732,
+      "nonFoodExpenditure": 373623,
+      "totalExpenditure": 794355
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 431484,
+      "nonFoodExpenditure": 414623,
+      "totalExpenditure": 846106
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 485033,
+      "nonFoodExpenditure": 418827,
+      "totalExpenditure": 903859
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 491426,
+      "nonFoodExpenditure": 474411,
+      "totalExpenditure": 965837
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 507218,
+      "nonFoodExpenditure": 495021,
+      "totalExpenditure": 1002239
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 532135,
+      "nonFoodExpenditure": 551786,
+      "totalExpenditure": 1083921
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 536327,
+      "nonFoodExpenditure": 576419,
+      "totalExpenditure": 1112746
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 589485,
+      "nonFoodExpenditure": 580343,
+      "totalExpenditure": 1169828
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 595310,
+      "nonFoodExpenditure": 642860,
+      "totalExpenditure": 1238170
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 640897,
+      "nonFoodExpenditure": 636672,
+      "totalExpenditure": 1277569
+    },
+    {
+      "region": "Maluku",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 679006,
+      "nonFoodExpenditure": 719492,
+      "totalExpenditure": 1398498
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 281916,
+      "nonFoodExpenditure": 247990,
+      "totalExpenditure": 529906
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 286031,
+      "nonFoodExpenditure": 276389,
+      "totalExpenditure": 562421
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 337639,
+      "nonFoodExpenditure": 270377,
+      "totalExpenditure": 608016
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 367971,
+      "nonFoodExpenditure": 334419,
+      "totalExpenditure": 702390
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 421216,
+      "nonFoodExpenditure": 368679,
+      "totalExpenditure": 789896
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 413580,
+      "nonFoodExpenditure": 395791,
+      "totalExpenditure": 809371
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 486734,
+      "nonFoodExpenditure": 440060,
+      "totalExpenditure": 926795
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 502810,
+      "nonFoodExpenditure": 503588,
+      "totalExpenditure": 1006398
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 514251,
+      "nonFoodExpenditure": 511839,
+      "totalExpenditure": 1026090
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 537605,
+      "nonFoodExpenditure": 555218,
+      "totalExpenditure": 1092824
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 556903,
+      "nonFoodExpenditure": 572438,
+      "totalExpenditure": 1129341
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 585162,
+      "nonFoodExpenditure": 543424,
+      "totalExpenditure": 1128586
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 660687,
+      "nonFoodExpenditure": 656472,
+      "totalExpenditure": 1317159
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 726547,
+      "nonFoodExpenditure": 720763,
+      "totalExpenditure": 1447310
+    },
+    {
+      "region": "Maluku Utara",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 749636,
+      "nonFoodExpenditure": 742896,
+      "totalExpenditure": 1492532
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 367893,
+      "nonFoodExpenditure": 382488,
+      "totalExpenditure": 750381
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 354867,
+      "nonFoodExpenditure": 345772,
+      "totalExpenditure": 700639
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 416901,
+      "nonFoodExpenditure": 389924,
+      "totalExpenditure": 806825
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 445820,
+      "nonFoodExpenditure": 456479,
+      "totalExpenditure": 902298
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 512796,
+      "nonFoodExpenditure": 517436,
+      "totalExpenditure": 1030232
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 482624,
+      "nonFoodExpenditure": 526777,
+      "totalExpenditure": 1009401
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 551032,
+      "nonFoodExpenditure": 570860,
+      "totalExpenditure": 1121892
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 614330,
+      "nonFoodExpenditure": 631187,
+      "totalExpenditure": 1245517
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 667673,
+      "nonFoodExpenditure": 700837,
+      "totalExpenditure": 1368510
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 687944,
+      "nonFoodExpenditure": 707070,
+      "totalExpenditure": 1395014
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 698303,
+      "nonFoodExpenditure": 749178,
+      "totalExpenditure": 1447481
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 723855,
+      "nonFoodExpenditure": 724651,
+      "totalExpenditure": 1448505
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 773831,
+      "nonFoodExpenditure": 824423,
+      "totalExpenditure": 1598254
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 836642,
+      "nonFoodExpenditure": 806846,
+      "totalExpenditure": 1643488
+    },
+    {
+      "region": "Papua Barat",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 878045,
+      "nonFoodExpenditure": 827294,
+      "totalExpenditure": 1705338
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 810863,
+      "nonFoodExpenditure": 831867,
+      "totalExpenditure": 1642730
+    },
+    {
+      "region": "Papua Barat Daya",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 857182,
+      "nonFoodExpenditure": 959693,
+      "totalExpenditure": 1816875
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": 330865,
+      "nonFoodExpenditure": 225626,
+      "totalExpenditure": 556491
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": 356651,
+      "nonFoodExpenditure": 246100,
+      "totalExpenditure": 602751
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": 379876,
+      "nonFoodExpenditure": 296036,
+      "totalExpenditure": 675911
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": 487272,
+      "nonFoodExpenditure": 212753,
+      "totalExpenditure": 700025
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": 473382,
+      "nonFoodExpenditure": 356371,
+      "totalExpenditure": 829753
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": 524592,
+      "nonFoodExpenditure": 411795,
+      "totalExpenditure": 936387
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": 638354,
+      "nonFoodExpenditure": 441507,
+      "totalExpenditure": 1079861
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": 623987,
+      "nonFoodExpenditure": 500709,
+      "totalExpenditure": 1124696
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": 665292,
+      "nonFoodExpenditure": 549427,
+      "totalExpenditure": 1214718
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": 723821,
+      "nonFoodExpenditure": 585893,
+      "totalExpenditure": 1309714
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": 792781,
+      "nonFoodExpenditure": 575598,
+      "totalExpenditure": 1368379
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": 858106,
+      "nonFoodExpenditure": 596214,
+      "totalExpenditure": 1454321
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": 866059,
+      "nonFoodExpenditure": 643934,
+      "totalExpenditure": 1509992
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 765393,
+      "nonFoodExpenditure": 813501,
+      "totalExpenditure": 1578894
+    },
+    {
+      "region": "Papua",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 830864,
+      "nonFoodExpenditure": 979903,
+      "totalExpenditure": 1810767
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 749474,
+      "nonFoodExpenditure": 677616,
+      "totalExpenditure": 1427090
+    },
+    {
+      "region": "Papua Selatan",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 805371,
+      "nonFoodExpenditure": 712048,
+      "totalExpenditure": 1517419
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 887039,
+      "nonFoodExpenditure": 600649,
+      "totalExpenditure": 1487688
+    },
+    {
+      "region": "Papua Tengah",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 874847,
+      "nonFoodExpenditure": 584240,
+      "totalExpenditure": 1459088
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2011,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2012,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2013,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2014,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2015,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2016,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2017,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2018,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2019,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2020,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2021,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2022,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2023,
+      "foodExpenditure": null,
+      "nonFoodExpenditure": null,
+      "totalExpenditure": null
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2024,
+      "foodExpenditure": 1157571,
+      "nonFoodExpenditure": 570904,
+      "totalExpenditure": 1728475
+    },
+    {
+      "region": "Papua Pegunungan",
+      "regionType": "province",
+      "year": 2025,
+      "foodExpenditure": 1256747,
+      "nonFoodExpenditure": 685250,
+      "totalExpenditure": 1941997
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2011,
+      "foodExpenditure": 293556,
+      "nonFoodExpenditure": 300108,
+      "totalExpenditure": 593664
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2012,
+      "foodExpenditure": 323478,
+      "nonFoodExpenditure": 309791,
+      "totalExpenditure": 633269
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2013,
+      "foodExpenditure": 356435,
+      "nonFoodExpenditure": 347126,
+      "totalExpenditure": 703561
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2014,
+      "foodExpenditure": 388350,
+      "nonFoodExpenditure": 387682,
+      "totalExpenditure": 776032
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2015,
+      "foodExpenditure": 412462,
+      "nonFoodExpenditure": 456361,
+      "totalExpenditure": 868823
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2016,
+      "foodExpenditure": 460639,
+      "nonFoodExpenditure": 485619,
+      "totalExpenditure": 946258
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2017,
+      "foodExpenditure": 527956,
+      "nonFoodExpenditure": 508541,
+      "totalExpenditure": 1036497
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2018,
+      "foodExpenditure": 556899,
+      "nonFoodExpenditure": 567818,
+      "totalExpenditure": 1124717
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2019,
+      "foodExpenditure": 572551,
+      "nonFoodExpenditure": 592690,
+      "totalExpenditure": 1165241
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2020,
+      "foodExpenditure": 603236,
+      "nonFoodExpenditure": 622449,
+      "totalExpenditure": 1225685
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2021,
+      "foodExpenditure": 622845,
+      "nonFoodExpenditure": 641744,
+      "totalExpenditure": 1264590
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2022,
+      "foodExpenditure": 665757,
+      "nonFoodExpenditure": 662025,
+      "totalExpenditure": 1327782
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2023,
+      "foodExpenditure": 711282,
+      "nonFoodExpenditure": 740588,
+      "totalExpenditure": 1451870
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2024,
+      "foodExpenditure": 751789,
+      "nonFoodExpenditure": 748767,
+      "totalExpenditure": 1500556
+    },
+    {
+      "region": "Indonesia",
+      "regionType": "national",
+      "year": 2025,
+      "foodExpenditure": 775516,
+      "nonFoodExpenditure": 793572,
+      "totalExpenditure": 1569088
+    }
+  ],
+  "warnings": [
+    "56 kombinasi wilayah dan tahun memiliki data yang belum lengkap dan dikecualikan dari peringkat.",
+    "Nusa Tenggara Barat (2012) memiliki selisih komponen di atas Rp1. Total resmi BPS dipertahankan."
+  ],
+  "retrievedAt": "2026-12-15T14:23:26.744Z",
+  "snapshotAt": "2026-12-15T14:23:26.795Z"
+}
